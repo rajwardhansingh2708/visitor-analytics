@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Raj Bio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(-45deg, #0f0f0f, #1a1a40, #000000, #16213e);
+      background-size: 400% 400%;
+      animation: gradient 12s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      width: 90%;
+      max-width: 600px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      text-decoration: none;
+      backdrop-filter: blur(15px);
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      transition: 0.3s;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.08);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .card i {
+      font-size: 60px;
+      transition: 0.3s;
+    }
+
+    /* Brand Colors */
+    .twitter i { color: #1DA1F2; }
+    .linkedin i { color: #0077B5; }
+    .reddit i { color: #FF4500; }
+    .discord i { color: #5865F2; }
+
+    @media(max-width:500px){
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <a href="https://twitter.com/rajwardhan2708" target="_blank" class="card twitter">
+    <i class="fa-brands fa-twitter"></i>
+  </a>
+
+  <a href="https://linkedin.com/in/raj-wardhan-singh-45081a179" target="_blank" class="card linkedin">
+    <i class="fa-brands fa-linkedin"></i>
+  </a>
+
+  <a href="https://reddit.com/user/Additional_Bed5482" target="_blank" class="card reddit">
+    <i class="fa-brands fa-reddit"></i>
+  </a>
+
+  <!-- Discord -->
+  <a href="https://discord.com/users/rjws_2708" target="_blank" class="card discord">
+    <i class="fa-brands fa-discord"></i>
+  </a>
+
+</div>
+
+<script>
+  fetch("https://bio-tracker-1-ui5d.onrender.com/")
+    .catch(() => {});
+</script>
+
+</body>
+</html>
